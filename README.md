@@ -22,7 +22,12 @@ confidence level, in 167 of the 200 characters allowed.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (UTF-8) and prints it to stdout.
+Writes the line to `/output/entry.txt` (UTF-8, creating the folder if
+needed) and prints it to stdout. The program validates that the line is
+a single non-empty line of at most 200 characters before writing, and
+exits non-zero with the reason on stderr if validation or writing
+fails. For a local dry run outside the judge sandbox, redirect the
+output folder: `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py`.
 
 ## License
 
